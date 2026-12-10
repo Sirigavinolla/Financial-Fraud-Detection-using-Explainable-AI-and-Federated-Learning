@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Data and model artifacts (review before committing)
+data/
+dataset/
+datasets/
+*.csv
+*.xlsx
+*.joblib
+*.pkl
+
+# Local DB/logs
+*.sqlite
+*.db
+*.log
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
