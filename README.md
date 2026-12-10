@@ -13,32 +13,28 @@ The report explores financial transaction fraud detection using the PaySim1 data
 - SHAP for model explainability
 - Federated Learning as a privacy-preserving approach
 
-## Repository contents
+## Project Structure
 
-```text
 Financial-Fraud-Detection/
 ├── README.md
 ├── requirements.txt
 ├── schema.sql
-├── .env.example
 ├── .gitignore
 ├── Procfile
 ├── docs/
 │   └── Project-Report.docx
 ├── certificates/
-│   └── README.md
-├── src/
-│   └── README.md
+│   └── IRJET Certification
 ├── templates/
-│   └── README.md
-├── static/
-│   ├── css/
-│   ├── js/
-│   └── images/
-├── models/
-├── notebooks/
+│   ├── about
+│   ├── base
+│   ├── home 
+│   ├── login 
+│   ├── model
+│   ├── prediction
+│   ├── register
+│   └── upload
 └── screenshots/
-```
 
 ## Important implementation status
 
@@ -91,8 +87,4 @@ IRJET Certificate
 - G Shirisha
 - K Nikhil
 
-B.Tech, Computer Science and Engineering (2022–2026)
-
-## Disclaimer
-
-Academic project for learning and demonstration. This package does not establish production readiness and must not be used to make real financial-security decisions.
+B.Tech, Computer Science and Engineering (2022–2026).
