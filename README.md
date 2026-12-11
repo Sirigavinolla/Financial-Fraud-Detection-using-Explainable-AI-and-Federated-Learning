@@ -83,8 +83,8 @@ IRJET Certificate
 
 ## Contributors
 
-- Kandukuri Sai Sruthi
 - G Shirisha
+- Kandukuri Sai Sruthi
 - K Nikhil
 
 B.Tech, Computer Science and Engineering (2022–2026).
